@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img" aria-labelledby="title desc">
+  <title id="title">HEBNU-IntelliLab</title>
+  <desc id="desc">Intelligent Computing Laboratory, Hebei Normal University. A stylized terrain profile drawn as a sequence of curves.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".35">
+      <stop stop-color="#0C1D36"/><stop offset="1" stop-color="#103751"/>
+    </linearGradient>
+    <linearGradient id="ridge">
+      <stop stop-color="#509FFF" stop-opacity="0"/><stop offset=".34" stop-color="#56B8FF"/><stop offset=".7" stop-color="#6AF2DA"/><stop offset="1" stop-color="#72CFDC" stop-opacity=".24"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#81CFDE" opacity=".21"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="264" rx="16" fill="url(#sky)"/>
+  <rect x="648" width="552" height="264" fill="url(#dots)"/>
+  <g fill="none" stroke="url(#ridge)" stroke-width="1.6">
+    <path d="M 628 166 C 750 179 722 64 800 109 S 883 40 970 51 S 1054 199 1270 41" opacity="0.58"/>
+    <path d="M 626 170 C 747 183 723 70 801 115 S 886 41 973 54 S 1060 203 1270 46" opacity="0.62"/>
+    <path d="M 624 174 C 745 186 724 76 803 120 S 888 42 976 57 S 1067 207 1270 52" opacity="0.66"/>
+    <path d="M 622 179 C 742 190 725 82 804 126 S 891 43 980 60 S 1073 211 1270 57" opacity="0.70"/>
+    <path d="M 620 183 C 740 193 726 88 806 131 S 894 43 983 63 S 1080 214 1270 62" opacity="0.74"/>
+    <path d="M 618 187 C 737 197 727 94 807 137 S 897 44 986 66 S 1086 218 1270 68" opacity="0.77"/>
+    <path d="M 616 191 C 735 200 727 101 809 143 S 899 45 989 69 S 1093 222 1270 73" opacity="0.81"/>
+    <path d="M 614 195 C 732 204 728 107 810 148 S 902 46 993 72 S 1099 226 1270 78" opacity="0.84"/>
+    <path d="M 612 200 C 729 207 729 113 812 154 S 905 47 996 75 S 1106 230 1270 84" opacity="0.87"/>
+    <path d="M 610 204 C 727 211 730 119 813 160 S 908 48 999 78 S 1112 234 1270 89" opacity="0.89"/>
+    <path d="M 608 208 C 724 214 731 125 815 165 S 910 49 1002 81 S 1119 238 1270 94" opacity="0.91"/>
+    <path d="M 606 212 C 722 218 732 131 816 171 S 913 50 1005 84 S 1125 242 1270 100" opacity="0.93"/>
+    <path d="M 604 216 C 719 221 733 137 817 176 S 916 50 1009 87 S 1132 245 1270 105" opacity="0.94"/>
+    <path d="M 602 221 C 716 225 734 143 819 182 S 919 51 1012 90 S 1138 249 1270 110" opacity="0.95"/>
+    <path d="M 600 225 C 714 228 735 149 820 188 S 921 52 1015 93 S 1145 253 1270 116" opacity="0.96"/>
+    <path d="M 598 229 C 711 232 736 155 822 193 S 924 53 1018 96 S 1151 257 1270 121" opacity="0.96"/>
+    <path d="M 595 233 C 709 235 736 162 823 199 S 927 54 1022 98 S 1158 261 1270 126" opacity="0.96"/>
+    <path d="M 593 237 C 706 239 737 168 825 204 S 930 55 1025 101 S 1164 265 1270 131" opacity="0.95"/>
+    <path d="M 591 241 C 704 242 738 174 826 210 S 932 56 1028 104 S 1171 269 1270 137" opacity="0.94"/>
+    <path d="M 589 246 C 701 246 739 180 828 216 S 935 57 1031 107 S 1177 273 1270 142" opacity="0.93"/>
+    <path d="M 587 250 C 698 249 740 186 829 221 S 938 57 1035 110 S 1184 276 1270 147" opacity="0.91"/>
+    <path d="M 585 254 C 696 253 741 192 830 227 S 941 58 1038 113 S 1190 280 1270 153" opacity="0.89"/>
+    <path d="M 583 258 C 693 256 742 198 832 232 S 943 59 1041 116 S 1197 284 1270 158" opacity="0.86"/>
+    <path d="M 581 262 C 691 260 743 204 833 238 S 946 60 1044 119 S 1203 288 1270 163" opacity="0.83"/>
+    <path d="M 579 267 C 688 263 744 210 835 244 S 949 61 1047 122 S 1210 292 1270 169" opacity="0.80"/>
+    <path d="M 577 271 C 685 267 745 216 836 249 S 952 62 1051 125 S 1216 296 1270 174" opacity="0.77"/>
+    <path d="M 575 275 C 683 270 745 223 838 255 S 954 63 1054 128 S 1223 300 1270 179" opacity="0.73"/>
+    <path d="M 573 279 C 680 274 746 229 839 261 S 957 64 1057 131 S 1229 304 1270 185" opacity="0.69"/>
+    <path d="M 571 283 C 678 277 747 235 841 266 S 960 64 1060 134 S 1236 307 1270 190" opacity="0.65"/>
+    <path d="M 569 288 C 675 281 748 241 842 272 S 963 65 1064 137 S 1242 311 1270 195" opacity="0.61"/>
+    <path d="M 567 292 C 673 284 749 247 844 277 S 965 66 1067 140 S 1249 315 1270 201" opacity="0.57"/>
+    <path d="M 565 296 C 670 288 750 253 845 283 S 968 67 1070 143 S 1255 319 1270 206" opacity="0.52"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path d="M56 53H99" stroke="#67E9D1" stroke-width="4"/>
+    <text x="116" y="60" fill="#88ECDD" font-weight="bold" font-size="19" letter-spacing="3">HEBEI NORMAL UNIVERSITY</text>
+    <text x="52" y="148" fill="#F9FCFF" font-weight="bold" font-size="70" letter-spacing="-2">HEBNU-IntelliLab</text>
+    <text x="56" y="205" fill="#CDE3F7" font-size="32">Intelligent Computing Laboratory</text>
+  </g>
+</svg>
