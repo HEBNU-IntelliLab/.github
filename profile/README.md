@@ -21,17 +21,20 @@
 | [**霍丽娜** · Lina Huo](https://it.hebtu.edu.cn/dynamic/content.jsp?id=fcc142cf20c84e95a5a05e67def50039) | 计算机科学系负责人、硕士生导师 | 深度学习、计算机视觉、图像处理与显著性目标检测 |
 | [**王威** · Wei Wang](https://it.hebtu.edu.cn/dynamic/content.jsp?id=26e414da04f14869b9690fe38ae7b27a) | 智能科学系负责人、硕士生导师 | 智能规划与多智能体协同、虚拟仿真与信息可视化、人工智能辅助教育 |
 
-## 研究方向 · Research
+## 研究方向 · Research Areas
 
-我们研究如何从遥感影像、高程数据和时间序列中提取可靠的信息。一个共同的问题是，当观测不完整、不同传感器之间存在偏差，或预测时间跨度发生变化时，模型能否保持准确？
+我们的研究从图像、视频与遥感数据中的目标识别和地形重建，延伸到时间序列预测与多智能体协同规划。我们也关注如何借助仿真和可视化，帮助人们理解复杂系统与学习过程。
 
-We study how learning systems reconstruct terrain, interpret images and forecast time series when observations are sparse, sensors are misaligned or prediction horizons change.
+We study how models detect salient objects, reconstruct terrain, forecast time series and coordinate multiple agents. We also explore how simulation and visualization can help people understand complex systems and assess learning.
 
-| 方向 | 我们关注的问题 |
+| 研究方向 · Area | 研究内容 · Focus |
 | --- | --- |
-| **遥感与地形重建**<br>GeoAI | 如何结合光学影像与稀疏激光雷达观测，恢复地形细节，并区分地面、树冠和建筑物？ |
-| **计算机视觉**<br>Computer Vision | 图像配准误差如何影响多源特征融合？语言提示能否帮助模型识别水体边界与显著目标？ |
-| **时间序列预测**<br>Time Series | 面对短期波动与长期趋势，模型如何按预测步长选择合适的历史信息？ |
+| **计算机视觉与多模态感知**<br>Computer Vision & Multimodal Perception | 结合颜色、深度和运动信息，研究复杂背景下的图像与视频显著性目标检测，探索语言提示对目标分割的作用。 |
+| **遥感解译与地形重建**<br>Remote Sensing & Terrain Reconstruction | 研究光学与雷达影像中的舰船检测和水体分割，融合光学影像、高程数据与激光雷达观测，开展数字高程模型超分辨率重建与裸地地形提取。 |
+| **智能规划与多智能体协同**<br>Planning & Multi-Agent Coordination | 面向自主探测任务，研究多个智能体如何分配任务、协调行动，并在环境变化时调整计划。 |
+| **时间序列预测**<br>Time Series Forecasting | 研究短期波动与长期趋势的联合建模，探索如何根据预测步长选择历史信息。 |
+| **虚拟仿真与信息可视化**<br>Simulation & Visualization | 研究三维场景渲染与虚拟现实中的交互方法，通过可视化呈现系统状态及其变化过程。 |
+| **人工智能辅助教育**<br>AI in Education | 研究如何利用学习数据评估学习进展，并以可视化方式向教师和学生提供反馈。 |
 
 ## 论文与代码 · Papers & Code
 
