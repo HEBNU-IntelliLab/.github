@@ -44,7 +44,7 @@
 
 可通过[导师主页](#课题组负责人)了解研究课题，参阅[学院研究生专业介绍](https://it.hebtu.edu.cn/a/yanjiushengjiaoyu/zyjs/index.html)选择报考方向。报考条件、专业目录和时间安排以河北师范大学研究生院当年发布的通知为准。
 
-[学校硕士招生通知](https://yjsy.hebtu.edu.cn/a/sszs/tzgg/index.html) · [学校博士招生通知](https://yjsy.hebtu.edu.cn/a/bszs/tzgg/index.html)
+[学校硕士招生通知](https://yjsy.hebtu.edu.cn/a/sszs/tzgg/index.html)
 
 ---
 

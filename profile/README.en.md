@@ -44,7 +44,7 @@ Intelligent planning, multi-agent coordination, virtual simulation, information 
 
 See the [faculty profiles](#lab-leads) and the school's [graduate programs](https://it.hebtu.edu.cn/a/yanjiushengjiaoyu/zyjs/index.html). The university's Graduate School publishes eligibility requirements, program listings and deadlines for each admissions cycle. The following notices are in Chinese.
 
-[University master's admissions](https://yjsy.hebtu.edu.cn/a/sszs/tzgg/index.html) · [University doctoral admissions](https://yjsy.hebtu.edu.cn/a/bszs/tzgg/index.html)
+[University master's admissions](https://yjsy.hebtu.edu.cn/a/sszs/tzgg/index.html)
 
 ---
 
