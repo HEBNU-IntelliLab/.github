@@ -14,12 +14,10 @@ The **Intelligent Computing Laboratory (HEBNU-IntelliLab)** is part of the [Scho
 
 ## Research
 
-- **Computer vision and multimodal perception.** We combine color, depth and motion cues to detect salient objects and study how language prompts guide image segmentation.
-- **Remote sensing and terrain reconstruction.** We detect ships and map water bodies in optical and radar imagery. We combine optical imagery, elevation data and lidar observations to improve the resolution of digital elevation models and extract bare-earth terrain.
-- **Planning and multi-agent coordination.** We study how autonomous agents divide tasks, coordinate their actions and revise plans as conditions change during exploration.
-- **Time series forecasting.** We model short-term fluctuations and long-term trends together, selecting historical observations that matter for each forecast horizon.
-- **Simulation and visualization.** We use 3D rendering and interactive virtual environments to show how complex systems change over time.
-- **AI in education.** We analyze learning data to assess progress and give teachers and students visual feedback.
+- Computer vision and multimodal perception
+- AI for remote sensing and terrain modeling
+- Intelligent planning and multi-agent coordination
+- Virtual simulation and information visualization
 
 ## Lab leads
 
